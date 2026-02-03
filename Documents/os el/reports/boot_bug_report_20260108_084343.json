@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-08T08:43:43.059117",
+  "bugs": [
+    {
+      "bug_type": "Startup Misconfiguration Bug",
+      "confidence": "Medium",
+      "evidence": "Multiple agents from same vendor: {'apple': 19}",
+      "impact": "Redundant startup tasks",
+      "possible_causes": [
+        "Duplicate updaters",
+        "Incomplete uninstall",
+        "Vendor helper misuse"
+      ]
+    }
+  ]
+}

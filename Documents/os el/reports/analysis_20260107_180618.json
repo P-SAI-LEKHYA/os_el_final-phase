@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-01-07T18:06:18.917068",
+  "anomalies": [
+    {
+      "type": "excessive_services",
+      "severity": "critical",
+      "message": "Extremely high service count: 777",
+      "impact": "Major boot delay (30-60+ seconds)"
+    },
+    {
+      "type": "suspicious_services",
+      "severity": "warning",
+      "message": "Found 4 services known to slow boot",
+      "services": [
+        {
+          "service": "com.google.GoogleUpdater.wake.system.plist",
+          "reason": "Google updater services"
+        },
+        {
+          "service": "com.google.keystone.daemon.plist",
+          "reason": "Google updater services"
+        },
+        {
+          "service": "com.google.keystone.xpcservice.plist",
+          "reason": "Google updater services"
+        },
+        {
+          "service": "com.google.keystone.agent.plist",
+          "reason": "Google updater services"
+        }
+      ]
+    },
+    {
+      "type": "degrading_performance",
+      "severity": "warning",
+      "message": "Service count increased by 777",
+      "impact": "Boot likely slower over time"
+    }
+  ],
+  "suggestions": [
+    {
+      "priority": "high",
+      "category": "services",
+      "title": "Remove Unnecessary Services",
+      "description": "You have 777 services - above normal (200-300)",
+      "actions": [
+        "Review and remove unused applications",
+        "Check for old Java, Adobe, Microsoft updaters",
+        "Disable unneeded services in System Preferences"
+      ]
+    },
+    {
+      "priority": "medium",
+      "category": "optimization",
+      "title": "Disable: Google updater services",
+      "description": "Found 4 service(s) of this type",
+      "services": [
+        "com.google.GoogleUpdater.wake.system.plist",
+        "com.google.keystone.daemon.plist",
+        "com.google.keystone.xpcservice.plist"
+      ],
+      "actions": [
+        "Consider if these services are needed",
+        "Disable auto-updates manually",
+        "Remove unused apps"
+      ]
+    },
+    {
+      "priority": "high",
+      "category": "maintenance",
+      "title": "System Cleanup Recommended",
+      "description": "Your Mac is accumulating services",
+      "actions": [
+        "Uninstall unused apps",
+        "Clear old launch agents",
+        "Consider fresh macOS install if very bloated"
+      ]
+    },
+    {
+      "priority": "low",
+      "category": "performance",
+      "title": "Monitor Disk Health",
+      "description": "Keep an eye on disk performance",
+      "actions": [
+        "Check Disk Utility for errors",
+        "Ensure at least 15% free space",
+        "Consider SSD upgrade if needed"
+      ]
+    }
+  ],
+  "boot_records_analyzed": 15
+}

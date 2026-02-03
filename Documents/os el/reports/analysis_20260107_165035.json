@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-01-07T16:50:35.725984",
+  "anomalies": [
+    {
+      "type": "excessive_services",
+      "severity": "critical",
+      "message": "Extremely high service count: 770",
+      "impact": "Major boot delay (30-60+ seconds)"
+    }
+  ],
+  "suggestions": [
+    {
+      "priority": "high",
+      "category": "services",
+      "title": "Remove Unnecessary Services",
+      "description": "You have 770 services - above normal (200-300)",
+      "actions": [
+        "Review and remove unused applications",
+        "Check for old Java, Adobe, Microsoft updaters",
+        "Disable unneeded services in System Preferences"
+      ]
+    },
+    {
+      "priority": "low",
+      "category": "performance",
+      "title": "Monitor Disk Health",
+      "description": "Keep an eye on disk performance",
+      "actions": [
+        "Check Disk Utility for errors",
+        "Ensure at least 15% free space",
+        "Consider SSD upgrade if needed"
+      ]
+    }
+  ],
+  "boot_records_analyzed": 2
+}

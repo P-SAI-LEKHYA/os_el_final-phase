@@ -1,0 +1,147 @@
+{
+  "collection_time": "2026-01-07T17:24:29.566628",
+  "boot_time": {
+    "raw": "{ sec = 1767786072, usec = 854278 } Wed Jan  7 17:11:12 2026",
+    "timestamp": 1767786072,
+    "datetime": "2026-01-07 17:11:12"
+  },
+  "uptime": {
+    "seconds": 797,
+    "formatted": "0h 13m 17s"
+  },
+  "system_info": {
+    "macos_version": "13.5",
+    "hardware_model": "MacBookAir10,1",
+    "cpu": "Apple M1"
+  },
+  "launch_daemons_count": 386,
+  "launch_daemons": [
+    "com.google.GoogleUpdater.wake.system.plist",
+    "com.google.keystone.daemon.plist",
+    "com.apple.symptomsd.plist",
+    "ssh.plist",
+    "com.apple.aslmanager.plist",
+    "com.apple.Kerberos.digest-service.plist",
+    "com.apple.BTServer.le.plist",
+    "com.apple.mobile.softwareupdated.plist",
+    "com.apple.cmio.AVCAssistant.plist",
+    "com.apple.mbsystemadministration.plist"
+  ],
+  "launch_agents_count": 391,
+  "launch_agents": [
+    "com.google.keystone.xpcservice.plist",
+    "com.google.keystone.agent.plist",
+    "com.apple.mdworker.shared.plist",
+    "com.apple.storedownloadd.plist",
+    "com.apple.accessibility.axassetsd.plist",
+    "com.apple.parentalcontrols.check.plist",
+    "com.apple.AOSHeartbeat.plist",
+    "com.apple.icloud.findmydeviced.findmydevice-user-agent.plist",
+    "com.apple.bookdatastored.plist",
+    "com.apple.powerchime.plist"
+  ],
+  "running_processes": [
+    {
+      "pid": "1",
+      "elapsed": "13:16",
+      "name": "/sbin/launchd"
+    },
+    {
+      "pid": "78",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/logd"
+    },
+    {
+      "pid": "79",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/smd"
+    },
+    {
+      "pid": "80",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/UserEventAgent"
+    },
+    {
+      "pid": "82",
+      "elapsed": "13:13",
+      "name": "/System/Library/PrivateFrameworks/Uninstall.framework/Resources/uninstalld"
+    },
+    {
+      "pid": "83",
+      "elapsed": "13:13",
+      "name": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd"
+    },
+    {
+      "pid": "84",
+      "elapsed": "13:13",
+      "name": "/System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted"
+    },
+    {
+      "pid": "87",
+      "elapsed": "13:13",
+      "name": "/usr/sbin/systemstats"
+    },
+    {
+      "pid": "89",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/configd"
+    },
+    {
+      "pid": "90",
+      "elapsed": "13:13",
+      "name": "endpointsecurityd"
+    },
+    {
+      "pid": "91",
+      "elapsed": "13:13",
+      "name": "/System/Library/CoreServices/powerd.bundle/powerd"
+    },
+    {
+      "pid": "92",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/IOMFB_bics_daemon"
+    },
+    {
+      "pid": "93",
+      "elapsed": "13:13",
+      "name": "/System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed"
+    },
+    {
+      "pid": "95",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/amfid"
+    },
+    {
+      "pid": "97",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/remoted"
+    },
+    {
+      "pid": "99",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/keybagd"
+    },
+    {
+      "pid": "100",
+      "elapsed": "13:13",
+      "name": "/System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework/Support/softwareupdated"
+    },
+    {
+      "pid": "102",
+      "elapsed": "13:13",
+      "name": "/usr/libexec/watchdogd"
+    },
+    {
+      "pid": "106",
+      "elapsed": "13:13",
+      "name": "/System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds"
+    },
+    {
+      "pid": "107",
+      "elapsed": "13:13",
+      "name": "/System/Library/CoreServices/iconservicesd"
+    }
+  ],
+  "disk_io": "disk0 \n    KB/t  tps  MB/s \n   15.56  719 10.93",
+  "loaded_services": 416
+}
